@@ -12,6 +12,7 @@ import OkQualityList      from "./pages/ok-quality/OkQualityList";
 import OkQualityForm      from "./pages/ok-quality/OkQualityForm";
 import OkQualityDetail    from "./pages/ok-quality/OkQualityDetail";
 import JadwalOperasiPage  from "./pages/ok-quality/JadwalOperasiPage";
+import OkDeathPage        from "./pages/ok-quality/OkDeathPage";
 import AdminLogs from "./pages/admin/AdminLogs";
 import NotFound404 from "./pages/404NotFound";
 import ForbiddenPage from "./pages/Forbidden";
@@ -58,6 +59,7 @@ const router = createBrowserRouter([
       { path: "/ok-quality/form/:id",     element: <OkQualityForm /> },
       { path: "/ok-quality/:id",          element: <OkQualityDetail /> },
       { path: "/jadwal-operasi",          element: <JadwalOperasiPage /> },
+      { path: "/ok-death",                element: <OkDeathPage /> },
 
       // ── Admin ────────────────────────────────────────────────
       { path: "/admin/logs",              element: <AdminLogs /> },
