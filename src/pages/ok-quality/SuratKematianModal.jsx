@@ -133,7 +133,6 @@ export default function SuratKematianModal({ noReg, namaPasien, onClose }) {
                     label="Tanggal / Jam"
                     value={[fmtTanggalLokal(r.Tanggal), r.Jam].filter(Boolean).join(" · ") || null}
                   />
-                  <InfoRow label="Telah Meninggal" value={r.TelahMeninggal} span />
                   <InfoRow label="Keterangan" value={r.Keterangan} span />
                   <InfoRow label="Dibuat Oleh" value={r.NamaUser} />
                 </div>

@@ -9,6 +9,33 @@ export async function getStats(params = {}) {
   return res.data;
 }
 
+// ── OK DEATH — pasien operasi meninggal (diambil bertahap / lazy) ───────────
+// Filter umum: { tanggal_dari, tanggal_sampai (tgl meninggal), search,
+//   dinilai: "sudah"|"belum", bucket: "lt24"|"h24_72"|"gt72"|"invalid" }
+// spesialis "__NONE__" = Tidak Ada Spesialisasi
+export const DEATH_NO_SPESIALIS = "__NONE__";
+
+export async function getDeathSummary(params = {}) {
+  const res = await axios.get(`${BASE}/death/summary`, { ...cfg, params });
+  return res.data;
+}
+
+export async function getDeathDokter(params = {}) {
+  const res = await axios.get(`${BASE}/death/dokter`, { ...cfg, params });
+  return res.data;
+}
+
+export async function getDeathPasien(params = {}) {
+  const res = await axios.get(`${BASE}/death/pasien`, { ...cfg, params });
+  return res.data;
+}
+
+// params: { periode: "bulan"|"minggu", jumlah, + filter umum (tanpa tanggal) }
+export async function getDeathTrend(params = {}) {
+  const res = await axios.get(`${BASE}/death/trend`, { ...cfg, params });
+  return res.data;
+}
+
 // ── NOTES (role ok-quality-notes — hanya catatan milik user sendiri) ───────
 // params: { no_jadwal } atau { no_reg } (data lama tanpa No_Jadwal)
 export async function getNotes(params = {}) {

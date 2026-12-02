@@ -10,6 +10,7 @@ import {
   ShieldCheck,
   Activity,
   CalendarDays,
+  HeartCrack,
 } from "lucide-react";
 import logoImage from "../assets/logo-urip.png";
 import { useAuth } from "../context/AuthContext";
@@ -33,6 +34,11 @@ const menuItems = [
     name: "Daftar Penilaian",
     path: "/ok-quality",
     icon: <ClipboardList className="w-5 h-5 shrink-0" />,
+  },
+  {
+    name: "Ok Death",
+    path: "/ok-death",
+    icon: <HeartCrack className="w-5 h-5 shrink-0" />,
   },
 ];
 

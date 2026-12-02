@@ -12,6 +12,7 @@
   "dependencies": {
     "@tailwindcss/vite": "^4.1.4",
     "axios": "^1.8.4",
+    "chart.js": "^4.4.9",
     "lucide-react": "^0.502.0",
     "qrcode.react": "^4.2.0",
     "react": "^19.0.0",
